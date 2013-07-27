@@ -1,7 +1,7 @@
 # Individual Contributor Assignment Agreement
 Thank you for your interest in contributing to BZFlag, copyright Tim Riker ("We" or "Us")
 This contributor agreement ("Agreement") documents the rights granted by contributors to Us. 
-This is a legally binding document, so please read it carefully before submitting any code to the project. In addition you may signify your agreement by DO SOMETHING HERE
+This is a legally binding document, so please read it carefully before submitting any code to the project. 
 
 This Agreement may cover more than one software project managed by Us and will be applied to all submissions made to Us.
 ## 1. Definitions
