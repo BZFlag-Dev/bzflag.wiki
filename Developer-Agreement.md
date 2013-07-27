@@ -13,8 +13,9 @@ This Agreement may cover more than one software project managed by Us and will b
 
 **"Material"** means the work of authorship which is made available by Us to third parties. When this Agreement covers more than one software project, the Material means the work of authorship to which the Contribution was Submitted. After You Submit the Contribution, it may be included in the Material.Material licensing is available with the Material itself and that this does not modify that license.
 
-**"Submit"** means any form of electronic, verbal, or written communication sent to Us or our representatives, including but not limited to electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, Us for the purpose of discussing and improving the Material, but excluding communication that is conspicuously marked or otherwise designated in writing by You as "Not a Contribution."
-"Submission Date" means the date on which You Submit a Contribution to Us.
+**"Submit"** means any form of electronic, verbal, or written communication sent to Us or our representatives, including but not limited to electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, Us for the purpose of discussing and improving the Material, but excluding communication that is conspicuously marked or otherwise designated in writing by You as **"Not a Contribution."**
+
+**"Submission Date"** means the date on which You Submit a Contribution to Us.
 
 **"Effective Date"** means the date You execute this Agreement or the date You first Submit a Contribution to Us, whichever is earlier.
 ## 2. Grant of Rights
